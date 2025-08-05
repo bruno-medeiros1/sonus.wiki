@@ -106,7 +106,7 @@ resource-pack=https://www.dropbox.com/s/your-link-here/SonusSounds.zip?dl=1
 You may also need to get the SHA-1 hash of your zip file and add it to the `resource-pack-sha1` line for security.
 
 > [!NOTE]
-> For steps 5 and 6, you could also use a plugin that manages all of this. ForcePack is an example, you can know more about this [here](https://modrinth.com/plugin/forcepack)
+> For steps 5 and 6, you could also use a plugin that manages all of this. **ForcePack** is an example of that, and you can know more about it [here](https://modrinth.com/plugin/forcepack)
 
 
 ### 7. Configure Sonus
