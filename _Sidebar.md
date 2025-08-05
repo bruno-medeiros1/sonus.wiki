@@ -3,4 +3,4 @@
 * [Permissions](Permissions)
 * [Showcase](Showcase)
 * [Guides](Guides)
-  * [Adding Custom Sounds](AddingCustomSounds)
+  * [Adding Custom Sounds](Adding-Custom-Sounds)
