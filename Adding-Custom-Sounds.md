@@ -35,6 +35,10 @@ SonusSounds/
 
 ```
 
+
+***
+
+
 ### 2. Create the `pack.mcmeta` File
 Every resource pack needs a `pack.mcmeta` file. Create this file inside your main `SonusSounds` folder.
 
@@ -52,6 +56,10 @@ Copy and paste the following content into it. You can change the description. Th
 > [!NOTE]
 > `pack_format: 32` is for Minecraft 1.21.x. You can find a full list of pack formats [here](https://minecraft.fandom.com/wiki/Pack_format) if you need to support other versions.
 
+
+***
+
+
 ### 3. Add Your Sound Files
 Now, place your `custom` sound files into the custom folder you created.
 
@@ -61,6 +69,10 @@ Let's say you have a sound file named `marketplace_ambiance.ogg`. You would plac
 ```
 SonusSounds/assets/minecraft/sounds/custom/marketplace_ambiance.ogg
 ```
+
+
+***
+
 
 ### 4. Define Your Sounds in `sounds.json`
 Next, you need to tell Minecraft what your custom sound is called. Create a file named `sounds.json` inside the `minecraft` folder (`SonusSounds/assets/minecraft/sounds.json`).
@@ -88,12 +100,19 @@ In this file, you will define your new sound event. The name you choose here is 
 - `"custom/marketplace_ambiance"`: This points to the `marketplace_ambiance.ogg` file inside your `sounds/custom` folder.
 - You can also have one sound event play a random sound from a list, like in the `custom.haunted_whispers` example.
 
+
+***
+
+
 ### 5.  Host Your Resource Pack
 Zip the contents of your `SonusSounds` folder (the assets folder and the `pack.mcmeta` file).
 
 Upload this zip file to a file hosting service that provides a direct download link. Dropbox is a popular choice (you need to change the `?dl=0` at the end of a share link to `?dl=1`).
 
 Copy the direct download link.
+
+
+***
 
 
 ### 6. Configure Your Server
@@ -107,6 +126,9 @@ You may also need to get the SHA-1 hash of your zip file and add it to the `reso
 
 > [!NOTE]
 > For steps 5 and 6, you could also use a plugin that manages all of this. **ForcePack** is an example of that, and you can know more about it [here](https://modrinth.com/plugin/forcepack)
+
+
+***
 
 
 ### 7. Configure Sonus
