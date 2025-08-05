@@ -2,12 +2,12 @@ Sonus allows you to play any sound from vanilla Minecraft or your custom sounds 
 
 ### Index
 - [Create Your Resource Pack Folder](https://github.com/bruno-medeiros1/sonus/wiki/Adding-Custom-Sounds/#1-create-your-resource-pack-folder)
-- [Create the pack.mcmeta File](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
-- [Add Your Sound Files](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
-- [Define Your Sounds in sounds.json](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
-- [Host Your Resource Pack](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
-- [Configure Your Server](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
-- [Configure Sonus](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
+- [Create the pack.mcmeta File](https://github.com/bruno-medeiros1/sonus/wiki/Adding-Custom-Sounds/#2-create-the-packmcmeta-file)
+- [Add Your Sound Files](https://github.com/bruno-medeiros1/sonus/wiki/Adding-Custom-Sounds/#3-add-your-sound-files)
+- [Define Your Sounds in sounds.json](https://github.com/bruno-medeiros1/sonus/wiki/Adding-Custom-Sounds/#4-define-your-sounds-in-soundsjson)
+- [Host Your Resource Pack](https://github.com/bruno-medeiros1/sonus/wiki/Adding-Custom-Sounds/#5--host-your-resource-pack)
+- [Configure Your Server](https://github.com/bruno-medeiros1/sonus/wiki/Adding-Custom-Sounds/#6-configure-your-server)
+- [Configure Sonus](https://github.com/bruno-medeiros1/sonus/wiki/Adding-Custom-Sounds/#7-configure-sonus)
 
 
 ***
