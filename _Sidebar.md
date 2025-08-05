@@ -2,3 +2,5 @@
 * [Commands](Commands)
 * [Permissions](Permissions)
 * [Showcase](Showcase)
+* [Guides](Guides)
+  * [Adding Custom Sounds](AddingCustomSounds)
