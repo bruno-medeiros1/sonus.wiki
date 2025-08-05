@@ -43,7 +43,7 @@ Copy and paste the following content into it. You can change the description. Th
 ```
 
 > [!NOTE]
-> `pack_format: 32` is for Minecraft 1.21.x. For 1.20.x, use 15. You can find a full list of pack formats [here](https://minecraft.fandom.com/wiki/Pack_format) if you need to support other versions.
+> `pack_format: 32` is for Minecraft 1.21.x. You can find a full list of pack formats [here](https://minecraft.fandom.com/wiki/Pack_format) if you need to support other versions.
 
 ### 3. Add Your Sound Files
 Now, place your `custom` sound files into the custom folder you created.
