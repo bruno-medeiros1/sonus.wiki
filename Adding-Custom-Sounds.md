@@ -1,6 +1,13 @@
-## Guide: Adding Custom Sounds
-
 Sonus allows you to play any sound from vanilla Minecraft or your custom sounds through a server resource pack. This guide will walk you through the entire process of adding a new custom sound to your server and using it with Sonus.
+
+### Index
+- [Create Your Resource Pack Folder](https://github.com/bruno-medeiros1/sonus/wiki/Adding-Custom-Sounds/#1-create-your-resource-pack-folder)
+- [Create the pack.mcmeta File](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
+- [Add Your Sound Files](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
+- [Define Your Sounds in sounds.json](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
+- [Host Your Resource Pack](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
+- [Configure Your Server](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
+- [Configure Sonus](https://github.com/bruno-medeiros1/elytra-essentials/wiki/Placeholders#statistics-placeholders)
 
 
 ***
